@@ -1,8 +1,8 @@
 """Corre la escalera del ping y dice en qué escalón se corta.
 
 Uso:
-    python 10_Diagnostico_de_red/ejemplos/01_escalera_del_ping.py GATEWAY SERVIDOR_INTERNO [NOMBRE]
-    python 10_Diagnostico_de_red/ejemplos/01_escalera_del_ping.py 192.168.10.1 192.168.20.10 ventas.interno.guayabo.example
+    python 10_Diagnostico_de_red/ejemplo_01_escalera_del_ping.py GATEWAY SERVIDOR_INTERNO [NOMBRE]
+    python 10_Diagnostico_de_red/ejemplo_01_escalera_del_ping.py 192.168.10.1 192.168.20.10 ventas.interno.guayabo.example
 
 Usa el comando ping del sistema (Windows, Linux o macOS) y solo la biblioteca estándar de Python.
 No reemplaza pensar: te dice dónde mirar primero.

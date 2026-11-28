@@ -1,6 +1,6 @@
 # Ejemplo: seguir un paquete en Packet Tracer
 
-Este ejemplo te deja ver con tus propios ojos el encapsulamiento del tema. Usá la red del [laboratorio 01](../../laboratorios/lab_01_red_de_una_sucursal.md) o armá una mínima: dos PC, un switch y un router.
+Este ejemplo te deja ver con tus propios ojos el encapsulamiento del tema. Usá la red del [laboratorio 01](../laboratorios/lab_01_red_de_una_sucursal.md) o armá una mínima: dos PC, un switch y un router.
 
 ## Modo simulación
 

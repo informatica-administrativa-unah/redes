@@ -1,6 +1,6 @@
 # Tema 03. Ejercicios
 
-Estos se responden en papel. Además de estos, hacé los niveles 1 a 4 de [`ejercicios/subneteo.yml`](../../ejercicios/subneteo.yml), que se revisan solos con `python herramientas/revisar.py`.
+Estos se responden en papel. Además de estos, hacé los niveles 1 a 4 de [`ejercicios/subneteo.yml`](../ejercicios/subneteo.yml), que se revisan solos con `python herramientas/revisar.py`.
 
 En todos, la primera subred es la número 1 y se usan la subred cero y la de todos unos.
 

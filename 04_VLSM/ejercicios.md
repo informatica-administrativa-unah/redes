@@ -1,6 +1,6 @@
 # Tema 04. Ejercicios
 
-Hacelos en papel. Los niveles 5 y 6 de [`ejercicios/subneteo.yml`](../../ejercicios/subneteo.yml) también son de este tema y se revisan solos.
+Hacelos en papel. Los niveles 5 y 6 de [`ejercicios/subneteo.yml`](../ejercicios/subneteo.yml) también son de este tema y se revisan solos.
 
 Reglas para todos: se asigna de mayor a menor, cada red pegada a la anterior, si dos empatan va primero la que aparece antes en la lista, y el gateway es el primer host.
 

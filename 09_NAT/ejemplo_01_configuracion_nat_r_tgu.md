@@ -1,6 +1,6 @@
 # Ejemplo: la configuración de NAT de R_TGU, comentada
 
-Es la del [laboratorio 04](../../laboratorios/lab_04_dhcp_dns_y_nat.md), con un comentario por línea. En Cisco, una línea que empieza con `!` es un comentario.
+Es la del [laboratorio 04](../laboratorios/lab_04_dhcp_dns_y_nat.md), con un comentario por línea. En Cisco, una línea que empieza con `!` es un comentario.
 
 ```
 ! Lo que da hacia adentro: las tres VLAN de usuarios y los enlaces a las sucursales

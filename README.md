@@ -35,9 +35,9 @@ Cada carpeta tiene lo mismo:
 ```
 03_Subneteo/
 ├── teoria.md          el capítulo: explicación, casos resueltos, errores comunes y preguntas de repaso
-├── ejemplos/          casos extra o scripts para comprobar tus cuentas
-├── ejercicios/        10 ejercicios de dificultad creciente
-└── soluciones/        una forma de resolverlos, con el paso a paso
+├── ejemplo_*          casos extra o scripts para comprobar tus cuentas
+├── ejercicios.md      10 ejercicios de dificultad creciente
+└── soluciones.md      una forma de resolverlos, con el paso a paso
 ```
 
 Y en la raíz:
@@ -96,7 +96,7 @@ Si no tenés Python en tu compu, abrí tu copia en GitHub Codespaces: botón "Co
 3. Hacé los ejercicios del tema en papel y compará con las soluciones.
 4. Para subneteo, VLSM e IPv6, completá también los niveles de `subneteo.yml` que corresponden.
 5. Cuando terminés los temas 01, 02 y 10, hacé el laboratorio 01; con el 06, el 02; con el 07, el 03; con el 08 y 09, el 04.
-6. Los scripts de `ejemplos/` sirven para comprobar, no para resolver. En el examen no vas a tener Python.
+6. Los scripts `ejemplo_*` sirven para comprobar, no para resolver. En el examen no vas a tener Python.
 
 ## Cómo contribuir
 

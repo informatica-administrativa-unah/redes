@@ -1,6 +1,6 @@
 # Tema 06. Ejercicios
 
-Para los de configuración, si podés, probalos en Packet Tracer con la red del [laboratorio 02](../../laboratorios/lab_02_vlans_y_router_en_un_palo.md).
+Para los de configuración, si podés, probalos en Packet Tracer con la red del [laboratorio 02](../laboratorios/lab_02_vlans_y_router_en_un_palo.md).
 
 ## Ejercicio 1
 

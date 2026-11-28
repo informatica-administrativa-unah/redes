@@ -1,7 +1,7 @@
 """Calcula los datos de una red IPv4 con el módulo ipaddress de Python.
 
 Uso:
-    python 02_Direccionamiento_IPv4_y_mascaras/ejemplos/01_calcular_con_python.py 192.168.20.77/26
+    python 02_Direccionamiento_IPv4_y_mascaras/ejemplo_01_calcular_con_python.py 192.168.20.77/26
 
 Sirve para comprobar tus cuentas DESPUÉS de hacerlas en papel. En el examen no vas a tener Python.
 Solo usa la biblioteca estándar.

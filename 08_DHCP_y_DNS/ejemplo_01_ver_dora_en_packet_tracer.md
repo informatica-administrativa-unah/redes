@@ -1,6 +1,6 @@
 # Ejemplo: ver DORA y una consulta DNS en Packet Tracer
 
-Con la red del [laboratorio 04](../../laboratorios/lab_04_dhcp_dns_y_nat.md) ya funcionando.
+Con la red del [laboratorio 04](../laboratorios/lab_04_dhcp_dns_y_nat.md) ya funcionando.
 
 ## DORA paso a paso
 

@@ -1,8 +1,8 @@
 """Abrevia y expande direcciones IPv6, y calcula su red, para comprobar tus respuestas.
 
 Uso:
-    python 05_IPv6_basico/ejemplos/01_abreviar_y_expandir.py 2001:0db8:0000:0000:0001:0000:0000:0001
-    python 05_IPv6_basico/ejemplos/01_abreviar_y_expandir.py 2001:db8:acad:12:a1b2::7/64
+    python 05_IPv6_basico/ejemplo_01_abreviar_y_expandir.py 2001:0db8:0000:0000:0001:0000:0000:0001
+    python 05_IPv6_basico/ejemplo_01_abreviar_y_expandir.py 2001:db8:acad:12:a1b2::7/64
 
 Python escribe la forma abreviada siguiendo el RFC 5952, la misma que pide el revisor.
 Solo usa la biblioteca estándar.

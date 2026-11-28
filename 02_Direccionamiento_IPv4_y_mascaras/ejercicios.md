@@ -1,6 +1,6 @@
 # Tema 02. Ejercicios
 
-Hacelos en papel, sin calculadora de subredes. La idea es que la cuenta te salga sola. Van de más fácil a más difícil. Los del nivel 1 del archivo [`ejercicios/subneteo.yml`](../../ejercicios/subneteo.yml) también son de este tema y se revisan solos.
+Hacelos en papel, sin calculadora de subredes. La idea es que la cuenta te salga sola. Van de más fácil a más difícil. Los del nivel 1 del archivo [`ejercicios/subneteo.yml`](../ejercicios/subneteo.yml) también son de este tema y se revisan solos.
 
 ## Ejercicio 1
 

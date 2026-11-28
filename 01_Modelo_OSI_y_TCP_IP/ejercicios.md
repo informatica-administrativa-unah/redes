@@ -1,6 +1,6 @@
 # Tema 01. Ejercicios
 
-Respondé en tu cuaderno o en una copia de este archivo. Van de más fácil a más difícil. Las soluciones están en `soluciones.md`, pero intentalo primero.
+Respondé en tu cuaderno o en una copia de este archivo. Van de más fácil a más difícil. Las soluciones están en [soluciones.md](soluciones.md), pero intentalo primero.
 
 ## Ejercicio 1
 

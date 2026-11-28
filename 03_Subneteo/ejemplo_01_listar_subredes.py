@@ -1,8 +1,8 @@
 """Lista las subredes de una red con un prefijo nuevo, para comprobar tus tablas de subneteo.
 
 Uso:
-    python 03_Subneteo/ejemplos/01_listar_subredes.py 192.168.60.0/24 27
-    python 03_Subneteo/ejemplos/01_listar_subredes.py 172.20.0.0/16 23 --hasta 20
+    python 03_Subneteo/ejemplo_01_listar_subredes.py 192.168.60.0/24 27
+    python 03_Subneteo/ejemplo_01_listar_subredes.py 172.20.0.0/16 23 --hasta 20
 
 Primero hacé la tabla en papel. Esto es para revisar, no para copiar.
 Solo usa la biblioteca estándar.

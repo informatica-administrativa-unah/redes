@@ -1,6 +1,6 @@
 # Ejemplo: leer show vlan brief y show interfaces trunk
 
-Así se ven las salidas de SW_TGU cuando el [laboratorio 02](../../laboratorios/lab_02_vlans_y_router_en_un_palo.md) está bien terminado. Compará las tuyas con estas.
+Así se ven las salidas de SW_TGU cuando el [laboratorio 02](../laboratorios/lab_02_vlans_y_router_en_un_palo.md) está bien terminado. Compará las tuyas con estas.
 
 ## show vlan brief
 

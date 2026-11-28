@@ -1,6 +1,6 @@
 # Tema 02. Soluciones
 
-Podés comprobar cualquier cuenta con el ejemplo [`01_calcular_con_python.py`](../ejemplos/01_calcular_con_python.py).
+Podés comprobar cualquier cuenta con el ejemplo [`01_calcular_con_python.py`](ejemplo_01_calcular_con_python.py).
 
 ## Ejercicio 1
 

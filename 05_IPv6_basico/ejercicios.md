@@ -1,6 +1,6 @@
 # Tema 05. Ejercicios
 
-El nivel 7 de [`ejercicios/subneteo.yml`](../../ejercicios/subneteo.yml) también es de este tema y se revisa solo.
+El nivel 7 de [`ejercicios/subneteo.yml`](../ejercicios/subneteo.yml) también es de este tema y se revisa solo.
 
 ## Ejercicio 1
 

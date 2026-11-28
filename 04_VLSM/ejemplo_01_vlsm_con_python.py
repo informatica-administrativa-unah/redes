@@ -1,7 +1,7 @@
 """Arma una tabla VLSM para comprobar la que hiciste en papel.
 
 Uso:
-    python 04_VLSM/ejemplos/01_vlsm_con_python.py 192.168.50.0/24 ventas=40 bodega=20 camaras=12 administracion=10 wan=2
+    python 04_VLSM/ejemplo_01_vlsm_con_python.py 192.168.50.0/24 ventas=40 bodega=20 camaras=12 administracion=10 wan=2
 
 Ordena de más hosts a menos (si empatan, respeta el orden en que los escribiste) y asigna cada red
 justo después de la anterior. Avisa si el pedido no cabe.

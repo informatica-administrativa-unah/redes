@@ -70,7 +70,7 @@ Desde PC_CAJA1, "Desktop", "Command Prompt":
 
 ## Paso 6. Seguir un paquete
 
-Seguí el [ejemplo del tema 01](../01_Modelo_OSI_y_TCP_IP/ejemplos/01_seguir_un_paquete.md): modo "Simulation", filtros ICMP y ARP, ping de PC_CAJA1 a PC_BODEGA, y mirá las capas en cada equipo.
+Seguí el [ejemplo del tema 01](../01_Modelo_OSI_y_TCP_IP/ejemplo_01_seguir_un_paquete.md): modo "Simulation", filtros ICMP y ARP, ping de PC_CAJA1 a PC_BODEGA, y mirá las capas en cada equipo.
 
 ## Paso 7. Romperlo a propósito
 

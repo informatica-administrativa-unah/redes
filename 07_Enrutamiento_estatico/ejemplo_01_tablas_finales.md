@@ -1,6 +1,6 @@
 # Ejemplo: tablas de enrutamiento finales de la empresa
 
-Así queda `show ip route` en los tres routers al terminar el [laboratorio 03](../../laboratorios/lab_03_enrutamiento_entre_sucursales.md), con las rutas flotantes ya configuradas y todos los enlaces funcionando. Se quitaron las líneas de leyenda.
+Así queda `show ip route` en los tres routers al terminar el [laboratorio 03](../laboratorios/lab_03_enrutamiento_entre_sucursales.md), con las rutas flotantes ya configuradas y todos los enlaces funcionando. Se quitaron las líneas de leyenda.
 
 ## R_TGU
 

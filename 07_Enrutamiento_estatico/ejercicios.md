@@ -1,6 +1,6 @@
 # Tema 07. Ejercicios
 
-Usá la topología del tema. Si podés, armala en Packet Tracer con el [laboratorio 03](../../laboratorios/lab_03_enrutamiento_entre_sucursales.md).
+Usá la topología del tema. Si podés, armala en Packet Tracer con el [laboratorio 03](../laboratorios/lab_03_enrutamiento_entre_sucursales.md).
 
 ## Ejercicio 1
 

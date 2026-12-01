@@ -2,6 +2,8 @@
 
 Subnetear es partir una red grande en redes más chicas. Es el tema que más pesa en los exámenes de redes y el que más se usa en el trabajo cuando hay que ordenar una red que creció sin plan. Este capítulo es largo a propósito: trae el porqué, el método, seis casos resueltos completos y los errores que más se repiten. Necesitás tener firme el tema 02, sobre todo la tabla de máscaras y el tamaño de bloque.
 
+Antes de empezar, hacé las tres preguntas de [Antes](quiz.md#antes-de-empezar) del quiz del tema; al terminar, las cinco de [Después](quiz.md#al-terminar).
+
 ## Por qué partir una red
 
 Imaginá que Comercial El Guayabo pone todas las PC, impresoras, cámaras y servidores de Tegucigalpa en una sola red 192.168.10.0/24. Funciona, pero tiene tres problemas:

@@ -2,6 +2,8 @@
 
 Todo lo que viene después en el curso (subneteo, VLSM, enrutamiento, NAT) depende de que entendás bien este tema. Si algo de aquí te queda flojo, el subneteo se vuelve memorizar trucos sin entender, y en el primer caso raro te perdés. Tomate el tiempo, hacé las conversiones a mano y no pasés al tema 03 hasta que el ejercicio 6 te salga sin ver la solución.
 
+Antes de empezar, hacé las tres preguntas de [Antes](quiz.md#antes-de-empezar) del quiz del tema; al terminar, las cinco de [Después](quiz.md#al-terminar).
+
 ## Qué es una dirección IPv4
 
 Una dirección IPv4 es un número de 32 bits. Para que las personas lo podamos leer, se parte en cuatro grupos de 8 bits (octetos) y cada octeto se escribe en decimal, separado por puntos. A eso se le llama notación decimal con puntos.

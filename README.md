@@ -109,6 +109,12 @@ Encontraste un error, se te ocurrió un ejercicio mejor o querés agregar un tem
 
 Para dudas sobre el material, usá Discussions de la organización. Para errores, abrí un issue.
 
+## Colaboradores
+
+Gracias a quienes aportan a este repo. Cuando tu PR se fusiona, quien lo revisa te agrega aquí con lo que hiciste.
+
+- [@Dio77799](https://github.com/Dio77799): autor y mantenimiento
+
 ## Licencia
 
 [MIT](LICENSE). Podés usar, copiar y adaptar el material, también en tus clases o tutorías, siempre que dejés el aviso de la licencia.
